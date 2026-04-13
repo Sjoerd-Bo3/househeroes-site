@@ -1,0 +1,11 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "794HF2GP3T.com.bo3dev.househeroes",
+        "paths": ["/invite/*"]
+      }
+    ]
+  }
+}
